@@ -97,7 +97,7 @@ Conducted statistical tests to validate insights:
 
 ## Author
 
-**Harshitha Mahindikar**
+**J Yadagiri**
 Data Analytics Project – Udemy Course Data Analysis & Insights
 
 This version looks professional on GitHub and is appropriate for academic submissions, internships, and portfolio showcases.
